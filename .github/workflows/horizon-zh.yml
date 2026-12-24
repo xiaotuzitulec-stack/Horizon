@@ -10,14 +10,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Check configuration
+        id: config
+        env:
+          KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          if [ -n "$KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipped. Set DEEPSEEK_API_KEY in Actions secrets." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/checkout@v4
+        if: steps.config.outputs.ready == 'true'
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@v6
+        if: steps.config.outputs.ready == 'true'
         with:
           version: '0.11.26'
       - run: uv sync --frozen --python 3.12
+        if: steps.config.outputs.ready == 'true'
       - name: Prepare Chinese feeds
+        if: steps.config.outputs.ready == 'true'
         run: |
           python - <<'PY'
           import json
@@ -36,12 +50,14 @@ jobs:
               json.dump(config,f)
           PY
       - name: Generate briefing
+        if: steps.config.outputs.ready == 'true'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
           test -n "$DEEPSEEK_API_KEY" || { echo "::error::Set DEEPSEEK_API_KEY in Actions secrets"; exit 1; }
           uv run --frozen horizon --hours 24
       - uses: actions/upload-artifact@v4
+        if: steps.config.outputs.ready == 'true'
         with:
           name: horizon-zh
           path: data/summaries/
