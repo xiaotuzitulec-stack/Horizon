@@ -11,6 +11,9 @@ FEEDS = {
     "OpenAI": "https://openai.com/news/rss.xml",
     "NVIDIA": "https://blogs.nvidia.com/feed/",
     "Federal Reserve": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "CNBC Markets": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "TechCrunch AI": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "Nasdaq Markets": "https://www.nasdaq.com/feed/rssoutbound?category=Markets",
 }
 UTC = timezone.utc
@@ -32,6 +35,7 @@ def parse(raw, name, now):
         try:
             host = urlsplit(link).hostname or ""
             domain = urlsplit(FEEDS[name]).hostname.removeprefix("www.")
+            domain = {"Ars Technica":"arstechnica.com"}.get(name, domain)
             if host != domain and not host.endswith("." + domain):
                 continue
             try:
@@ -49,7 +53,7 @@ def main():
     items, status = {}, {}
     for name, url in FEEDS.items():
         try:
-            with urlopen(Request(url, headers={"User-Agent":"HorizonRSS/1.0"}), timeout=15) as response:
+            with urlopen(Request(url, headers={"User-Agent":"HorizonRSS/1.0"}), timeout=10) as response:
                 raw = response.read(8000000)
             rows = sorted(parse(raw, name, now), key=lambda r:r["time"], reverse=True)[:12]
             status[name] = len(rows)
