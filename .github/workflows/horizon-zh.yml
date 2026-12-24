@@ -1,0 +1,49 @@
+name: Horizon Chinese briefing
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 22 * * *'
+permissions:
+  contents: read
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.11.26'
+      - run: uv sync --frozen --python 3.12
+      - name: Prepare Chinese feeds
+        run: |
+          python - <<'PY'
+          import json
+          feeds = {
+            "OpenAI": "https://openai.com/news/rss.xml",
+            "NVIDIA": "https://blogs.nvidia.com/feed/",
+            "Federal Reserve": "https://www.federalreserve.gov/feeds/press_all.xml",
+            "Nasdaq Markets": "https://www.nasdaq.com/feed/rssoutbound?category=Markets"
+          }
+          config = {
+            "ai": {"provider":"deepseek","model":"deepseek-v4-flash","base_url":"https://api.deepseek.com","api_key_env":"DEEPSEEK_API_KEY","languages":["zh"]},
+            "sources":{"rss":[{"name":n,"url":u,"profile":"tech-news"} for n,u in feeds.items()]},
+            "processing":{"profiles_dir":"profiles","default_profile":"tech-news","profile_settings":{"tech-news":{"threshold":6.0,"topic_dedup":True}}}
+          }
+          with open("data/config.json","w") as f:
+              json.dump(config,f)
+          PY
+      - name: Generate briefing
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          test -n "$DEEPSEEK_API_KEY" || { echo "::error::Set DEEPSEEK_API_KEY in Actions secrets"; exit 1; }
+          uv run --frozen horizon --hours 24
+      - uses: actions/upload-artifact@v4
+        with:
+          name: horizon-zh
+          path: data/summaries/
+          if-no-files-found: error
+          retention-days: 14
