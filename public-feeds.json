@@ -1,26 +1,50 @@
 {
-  "collected_at": "2026-12-24T16:17:41.725923+00:00",
+  "collected_at": "2026-12-25T02:32:13.853175+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
     "CNBC Markets": 12,
-    "TechCrunch AI": 6,
+    "TechCrunch AI": 7,
     "Ars Technica": 12,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
     {
       "source": "CNBC Markets",
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "time": "2026-12-24T16:11:59+00:00"
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "time": "2026-12-25T02:26:05+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "time": "2026-12-25T00:22:25+00:00"
     },
     {
       "source": "CNBC Markets",
       "title": "Business is booming in the year-round Christmas town",
       "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "time": "2026-12-24T16:08:01+00:00"
+      "time": "2026-12-24T22:35:24+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "time": "2026-12-24T16:44:04+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "time": "2026-12-24T16:34:28+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "time": "2026-12-24T16:11:59+00:00"
     },
     {
       "source": "CNBC Markets",
@@ -59,28 +83,10 @@
       "time": "2026-12-24T06:00:02+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "time": "2026-12-24T00:27:47+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "time": "2026-12-23T22:19:53+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "time": "2026-12-23T22:12:49+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "time": "2026-12-23T21:55:01+00:00"
+      "source": "TechCrunch AI",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "time": "2026-12-24T22:32:42+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -117,6 +123,12 @@
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "time": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "time": "2026-12-24T18:44:38+00:00"
     },
     {
       "source": "Ars Technica",
@@ -183,12 +195,6 @@
       "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "time": "2026-12-23T16:01:07+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "time": "2026-12-23T15:34:47+00:00"
     }
   ]
 }
