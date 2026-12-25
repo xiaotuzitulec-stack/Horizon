@@ -1,15 +1,21 @@
 {
-  "collected_at": "2026-12-25T02:32:13.853175+00:00",
+  "collected_at": "2026-12-25T17:41:40.120669+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
     "CNBC Markets": 12,
-    "TechCrunch AI": 7,
-    "Ars Technica": 12,
+    "TechCrunch AI": 3,
+    "Ars Technica": 5,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
+    {
+      "source": "CNBC Markets",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "time": "2026-12-25T12:00:01+00:00"
+    },
     {
       "source": "CNBC Markets",
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -77,12 +83,6 @@
       "time": "2026-12-24T06:07:43+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "time": "2026-12-24T06:00:02+00:00"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -101,28 +101,10 @@
       "time": "2026-12-24T15:00:00+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "time": "2026-12-23T22:19:38+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "time": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "time": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "time": "2026-12-23T16:43:29+00:00"
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "time": "2026-12-25T11:00:28+00:00"
     },
     {
       "source": "Ars Technica",
@@ -147,54 +129,6 @@
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
       "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
       "time": "2026-12-24T12:00:10+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "time": "2026-12-23T23:10:59+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "time": "2026-12-23T21:00:50+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "time": "2026-12-23T19:00:10+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "time": "2026-12-23T18:30:32+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Hundreds of papers include randomly generated data",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "time": "2026-12-23T17:50:51+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "time": "2026-12-23T17:22:03+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "time": "2026-12-23T17:20:38+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "time": "2026-12-23T16:01:07+00:00"
     }
   ]
 }
