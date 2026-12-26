@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-25T17:41:40.120669+00:00",
+  "collected_at": "2026-12-26T02:19:03.259047+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
-    "CNBC Markets": 12,
-    "TechCrunch AI": 3,
-    "Ars Technica": 5,
+    "CNBC Markets": 7,
+    "TechCrunch AI": 4,
+    "Ars Technica": 3,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
@@ -53,34 +53,10 @@
       "time": "2026-12-24T16:11:59+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "time": "2026-12-24T14:18:35+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "time": "2026-12-24T13:43:10+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-      "time": "2026-12-24T13:15:01+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "time": "2026-12-24T06:41:17+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "time": "2026-12-24T06:07:43+00:00"
+      "source": "TechCrunch AI",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "time": "2026-12-25T23:25:29+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -117,18 +93,6 @@
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "time": "2026-12-24T15:00:23+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "time": "2026-12-24T13:00:41+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "time": "2026-12-24T12:00:10+00:00"
     }
   ]
 }
