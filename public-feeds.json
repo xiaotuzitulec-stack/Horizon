@@ -1,56 +1,32 @@
 {
-  "collected_at": "2026-12-26T02:19:03.259047+00:00",
+  "collected_at": "2026-12-26T16:50:35.935052+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
-    "CNBC Markets": 7,
-    "TechCrunch AI": 4,
-    "Ars Technica": 3,
+    "CNBC Markets": 3,
+    "TechCrunch AI": 1,
+    "Ars Technica": 1,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
     {
       "source": "CNBC Markets",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "time": "2026-12-25T12:00:01+00:00"
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "time": "2026-12-26T14:06:01+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "time": "2026-12-25T02:26:05+00:00"
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "time": "2026-12-26T13:52:10+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "time": "2026-12-25T00:22:25+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Business is booming in the year-round Christmas town",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "time": "2026-12-24T22:35:24+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-      "time": "2026-12-24T16:44:04+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "time": "2026-12-24T16:34:28+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "time": "2026-12-24T16:11:59+00:00"
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "time": "2026-12-26T06:00:01+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -59,40 +35,10 @@
       "time": "2026-12-25T23:25:29+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "time": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "time": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "time": "2026-12-24T15:00:00+00:00"
-    },
-    {
       "source": "Ars Technica",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "time": "2026-12-25T11:00:28+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "time": "2026-12-24T18:44:38+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "time": "2026-12-24T15:00:23+00:00"
     }
   ]
 }
