@@ -1,15 +1,21 @@
 {
-  "collected_at": "2026-12-26T16:50:35.935052+00:00",
+  "collected_at": "2026-12-27T01:28:59.515246+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
-    "CNBC Markets": 3,
-    "TechCrunch AI": 1,
-    "Ars Technica": 1,
+    "CNBC Markets": 4,
+    "TechCrunch AI": 3,
+    "Ars Technica": 0,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
+    {
+      "source": "CNBC Markets",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "time": "2026-12-26T21:04:40+00:00"
+    },
     {
       "source": "CNBC Markets",
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -30,15 +36,21 @@
     },
     {
       "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "time": "2026-12-26T21:30:32+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "time": "2026-12-26T18:25:12+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "time": "2026-12-25T23:25:29+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "time": "2026-12-25T11:00:28+00:00"
     }
   ]
 }
