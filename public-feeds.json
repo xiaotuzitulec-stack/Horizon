@@ -1,26 +1,44 @@
 {
-  "collected_at": "2026-12-27T17:22:13.293200+00:00",
+  "collected_at": "2026-12-28T02:07:07.650512+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
-    "CNBC Markets": 8,
-    "TechCrunch AI": 2,
+    "CNBC Markets": 7,
+    "TechCrunch AI": 5,
     "Ars Technica": 0,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
     {
       "source": "CNBC Markets",
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "time": "2026-12-27T14:17:41+00:00"
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "time": "2026-12-28T02:01:54+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-      "time": "2026-12-27T14:15:01+00:00"
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "time": "2026-12-28T01:54:58+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "time": "2026-12-27T22:58:31+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "time": "2026-12-27T22:45:36+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "time": "2026-12-27T22:30:10+00:00"
     },
     {
       "source": "CNBC Markets",
@@ -35,28 +53,22 @@
       "time": "2026-12-27T06:00:01+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "time": "2026-12-26T21:04:40+00:00"
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "time": "2026-12-27T22:15:00+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "time": "2026-12-26T14:06:01+00:00"
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "time": "2026-12-27T19:32:22+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Buffett's children remain in control at Berkshire... for now",
-      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "time": "2026-12-26T13:52:10+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "time": "2026-12-26T06:00:01+00:00"
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "time": "2026-12-27T17:00:00+00:00"
     },
     {
       "source": "TechCrunch AI",
