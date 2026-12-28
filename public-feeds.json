@@ -1,56 +1,92 @@
 {
-  "collected_at": "2026-12-28T02:07:07.650512+00:00",
+  "collected_at": "2026-12-28T21:28:30.305380+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 0,
-    "CNBC Markets": 7,
-    "TechCrunch AI": 5,
-    "Ars Technica": 0,
+    "CNBC Markets": 12,
+    "TechCrunch AI": 4,
+    "Ars Technica": 7,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
     {
       "source": "CNBC Markets",
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "time": "2026-12-28T02:01:54+00:00"
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "time": "2026-12-28T21:20:46+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "time": "2026-12-28T01:54:58+00:00"
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "time": "2026-12-28T20:02:19+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Trump says he will let export-control bill become law without his signature",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "time": "2026-12-28T19:56:55+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "time": "2026-12-28T19:49:20+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "time": "2026-12-28T18:11:48+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "time": "2026-12-28T17:31:11+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "time": "2026-12-28T17:16:45+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "time": "2026-12-28T16:59:21+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "time": "2026-12-28T16:52:31+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "time": "2026-12-28T15:15:10+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "time": "2026-12-28T14:33:25+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Trump says he will let export control bill become law without his signature",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "time": "2026-12-27T22:58:31+00:00"
+      "time": "2026-12-28T14:21:13+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "time": "2026-12-27T22:45:36+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "2 big things we're watching in the stock market in the week ahead",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "time": "2026-12-27T22:30:10+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "time": "2026-12-27T13:42:06+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-      "time": "2026-12-27T06:00:01+00:00"
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "time": "2026-12-28T20:33:01+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -71,16 +107,46 @@
       "time": "2026-12-27T17:00:00+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "time": "2026-12-26T21:30:32+00:00"
+      "source": "Ars Technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "time": "2026-12-28T21:06:04+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "time": "2026-12-26T18:25:12+00:00"
+      "source": "Ars Technica",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "time": "2026-12-28T19:35:02+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "time": "2026-12-28T17:05:07+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "time": "2026-12-28T15:13:05+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "time": "2026-12-28T14:00:34+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "time": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "time": "2026-12-28T12:00:05+00:00"
     }
   ]
 }
