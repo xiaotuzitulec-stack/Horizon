@@ -1,15 +1,57 @@
 {
-  "collected_at": "2026-12-29T18:47:33.911811+00:00",
+  "collected_at": "2026-12-30T02:40:22.190209+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
-    "Federal Reserve": 0,
+    "Federal Reserve": 1,
     "CNBC Markets": 12,
-    "TechCrunch AI": 5,
-    "Ars Technica": 10,
+    "TechCrunch AI": 8,
+    "Ars Technica": 8,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
+    {
+      "source": "Federal Reserve",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "time": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "time": "2026-12-30T01:46:12+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "time": "2026-12-29T23:59:49+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "time": "2026-12-29T21:53:43+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "time": "2026-12-29T21:31:47+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "time": "2026-12-29T21:08:46+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+      "time": "2026-12-29T19:27:36+00:00"
+    },
     {
       "source": "CNBC Markets",
       "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
@@ -36,24 +78,6 @@
     },
     {
       "source": "CNBC Markets",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "time": "2026-12-29T16:16:00+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "time": "2026-12-29T16:12:58+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "time": "2026-12-29T16:11:44+00:00"
-    },
-    {
-      "source": "CNBC Markets",
       "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
       "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
       "time": "2026-12-29T14:51:07+00:00"
@@ -65,22 +89,22 @@
       "time": "2026-12-29T14:12:06+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "time": "2026-12-29T14:03:05+00:00"
+      "source": "TechCrunch AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "time": "2026-12-30T00:02:26+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "time": "2026-12-29T13:11:50+00:00"
+      "source": "TechCrunch AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "time": "2026-12-29T23:23:56+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "time": "2026-12-29T13:00:11+00:00"
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "time": "2026-12-29T20:15:00+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -111,6 +135,12 @@
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "time": "2026-12-28T20:33:01+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "time": "2026-12-29T20:41:40+00:00"
     },
     {
       "source": "Ars Technica",
@@ -153,24 +183,6 @@
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "time": "2026-12-28T15:13:05+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "time": "2026-12-28T14:00:34+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "time": "2026-12-28T13:00:38+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "time": "2026-12-28T12:00:05+00:00"
     }
   ]
 }
