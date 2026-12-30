@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-30T02:40:22.190209+00:00",
+  "collected_at": "2026-12-30T18:25:38.977151+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 1,
     "CNBC Markets": 12,
-    "TechCrunch AI": 8,
-    "Ars Technica": 8,
+    "TechCrunch AI": 6,
+    "Ars Technica": 6,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
@@ -18,75 +18,81 @@
     },
     {
       "source": "CNBC Markets",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "time": "2026-12-30T01:46:12+00:00"
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "time": "2026-12-30T18:24:15+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "time": "2026-12-29T23:59:49+00:00"
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "time": "2026-12-30T18:14:38+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "time": "2026-12-29T21:53:43+00:00"
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "time": "2026-12-30T17:39:28+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "time": "2026-12-29T21:31:47+00:00"
+      "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+      "time": "2026-12-30T16:43:50+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "time": "2026-12-29T21:08:46+00:00"
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "time": "2026-12-30T16:39:00+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-      "time": "2026-12-29T19:27:36+00:00"
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "time": "2026-12-30T16:35:48+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-      "time": "2026-12-29T18:28:32+00:00"
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "time": "2026-12-30T16:26:04+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "time": "2026-12-29T17:56:37+00:00"
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "time": "2026-12-30T14:07:31+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-      "time": "2026-12-29T16:56:12+00:00"
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "time": "2026-12-30T13:48:53+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Amazon shares are doing something unusual",
-      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-      "time": "2026-12-29T16:55:33+00:00"
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "time": "2026-12-30T13:48:35+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "time": "2026-12-29T14:51:07+00:00"
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "time": "2026-12-30T13:33:31+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-      "time": "2026-12-29T14:12:06+00:00"
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "time": "2026-12-30T13:25:09+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "time": "2026-12-30T15:27:00+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -119,22 +125,16 @@
       "time": "2026-12-29T15:45:00+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "time": "2026-12-28T22:30:28+00:00"
+      "source": "Ars Technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "time": "2026-12-30T13:00:27+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "time": "2026-12-28T21:27:00+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "time": "2026-12-28T20:33:01+00:00"
+      "source": "Ars Technica",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "time": "2026-12-30T12:00:04+00:00"
     },
     {
       "source": "Ars Technica",
@@ -159,30 +159,6 @@
       "title": "Film Technica: Our top picks for the best films of 2026",
       "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "time": "2026-12-29T12:00:15+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "time": "2026-12-28T21:06:04+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "time": "2026-12-28T19:35:02+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Why zombie-ant corpses linger longer",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "time": "2026-12-28T17:05:07+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "time": "2026-12-28T15:13:05+00:00"
     }
   ]
 }
