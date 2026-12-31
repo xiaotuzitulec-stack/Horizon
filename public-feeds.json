@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-30T18:25:38.977151+00:00",
+  "collected_at": "2026-12-31T02:37:51.996198+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
-    "Federal Reserve": 1,
+    "Federal Reserve": 2,
     "CNBC Markets": 12,
     "TechCrunch AI": 6,
     "Ars Technica": 6,
@@ -12,9 +12,57 @@
   "items": [
     {
       "source": "Federal Reserve",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "time": "2026-12-30T19:00:00+00:00"
+    },
+    {
+      "source": "Federal Reserve",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "time": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "time": "2026-12-31T02:05:34+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "time": "2026-12-31T00:24:13+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "time": "2026-12-30T23:13:14+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "time": "2026-12-30T22:21:39+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "time": "2026-12-30T21:17:47+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "time": "2026-12-30T19:47:49+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "time": "2026-12-30T19:43:26+00:00"
     },
     {
       "source": "CNBC Markets",
@@ -36,12 +84,6 @@
     },
     {
       "source": "CNBC Markets",
-      "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-      "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-      "time": "2026-12-30T16:43:50+00:00"
-    },
-    {
-      "source": "CNBC Markets",
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "time": "2026-12-30T16:39:00+00:00"
@@ -51,42 +93,6 @@
       "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
       "time": "2026-12-30T16:35:48+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "time": "2026-12-30T16:26:04+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "After years of waiting, some rare disease patients got first treatments this year",
-      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-      "time": "2026-12-30T14:07:31+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "time": "2026-12-30T13:48:53+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "time": "2026-12-30T13:48:35+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "time": "2026-12-30T13:33:31+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "time": "2026-12-30T13:25:09+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -126,6 +132,18 @@
     },
     {
       "source": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "time": "2026-12-30T21:07:58+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "time": "2026-12-30T20:12:33+00:00"
+    },
+    {
+      "source": "Ars Technica",
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
       "time": "2026-12-30T13:00:27+00:00"
@@ -147,18 +165,6 @@
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
       "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "time": "2026-12-29T18:10:01+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "time": "2026-12-29T13:00:18+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "time": "2026-12-29T12:00:15+00:00"
     }
   ]
 }
