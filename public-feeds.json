@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-31T18:40:19.666310+00:00",
+  "collected_at": "2027-01-01T02:43:08.301551+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
     "Federal Reserve": 1,
     "CNBC Markets": 12,
-    "TechCrunch AI": 2,
-    "Ars Technica": 6,
+    "TechCrunch AI": 3,
+    "Ars Technica": 4,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
@@ -18,15 +18,45 @@
     },
     {
       "source": "CNBC Markets",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "time": "2026-12-31T23:22:08+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "time": "2026-12-31T21:18:13+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T20:07:56+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "time": "2026-12-31T19:29:07+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T19:21:31+00:00"
+    },
+    {
+      "source": "CNBC Markets",
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
       "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
       "time": "2026-12-31T18:06:35+00:00"
     },
     {
       "source": "CNBC Markets",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "time": "2026-12-31T18:04:43+00:00"
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "time": "2026-12-31T17:45:33+00:00"
     },
     {
       "source": "CNBC Markets",
@@ -54,39 +84,15 @@
     },
     {
       "source": "CNBC Markets",
-      "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-      "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-      "time": "2026-12-31T16:15:11+00:00"
-    },
-    {
-      "source": "CNBC Markets",
       "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
       "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
       "time": "2026-12-31T15:23:57+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Nike: Just buy it — for less, says Mike Khouw",
-      "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-      "time": "2026-12-31T13:28:05+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "time": "2026-12-31T12:27:24+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "time": "2026-12-31T06:00:01+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "time": "2026-12-31T03:26:20+00:00"
+      "source": "TechCrunch AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "time": "2026-12-31T19:27:58+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -123,18 +129,6 @@
       "title": "The Trump Administration doesn't have a science policy; it has four",
       "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
       "time": "2026-12-30T20:12:33+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "time": "2026-12-30T13:00:27+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "time": "2026-12-30T12:00:04+00:00"
     }
   ]
 }
