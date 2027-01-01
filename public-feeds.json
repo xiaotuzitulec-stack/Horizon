@@ -1,32 +1,38 @@
 {
-  "collected_at": "2027-01-01T02:43:08.301551+00:00",
+  "collected_at": "2027-01-01T18:51:12.888003+00:00",
   "status": {
     "OpenAI": 0,
     "NVIDIA": 0,
-    "Federal Reserve": 1,
+    "Federal Reserve": 0,
     "CNBC Markets": 12,
     "TechCrunch AI": 3,
-    "Ars Technica": 4,
+    "Ars Technica": 7,
     "Nasdaq Markets": "TimeoutError"
   },
   "items": [
     {
-      "source": "Federal Reserve",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "time": "2026-12-30T19:00:00+00:00"
+      "source": "CNBC Markets",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "time": "2027-01-01T17:22:10+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "time": "2027-01-01T08:05:30+00:00"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "time": "2027-01-01T05:01:01+00:00"
     },
     {
       "source": "CNBC Markets",
       "title": "Trump hikes Canada auto tariffs to 35%",
       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "time": "2026-12-31T23:22:08+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "time": "2026-12-31T21:18:13+00:00"
     },
     {
       "source": "CNBC Markets",
@@ -77,16 +83,10 @@
       "time": "2026-12-31T17:02:05+00:00"
     },
     {
-      "source": "CNBC Markets",
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "time": "2026-12-31T16:20:58+00:00"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-      "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-      "time": "2026-12-31T15:23:57+00:00"
+      "source": "TechCrunch AI",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "time": "2027-01-01T18:00:00+00:00"
     },
     {
       "source": "TechCrunch AI",
@@ -101,10 +101,34 @@
       "time": "2026-12-31T18:30:00+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "time": "2026-12-30T15:27:00+00:00"
+      "source": "Ars Technica",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "time": "2027-01-01T17:01:02+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "time": "2027-01-01T16:21:15+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "time": "2027-01-01T14:11:07+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "time": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "time": "2027-01-01T12:00:59+00:00"
     },
     {
       "source": "Ars Technica",
@@ -117,18 +141,6 @@
       "title": "The best cars Ars Technica drove in 2026",
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
       "time": "2026-12-31T12:00:03+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "time": "2026-12-30T21:07:58+00:00"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "time": "2026-12-30T20:12:33+00:00"
     }
   ]
 }
